@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "416837154018",
+    "project_id": "stellarc-eb7ac",
+    "storage_bucket": "stellarc-eb7ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416837154018:android:0347809843c56482fa5abb",
+        "android_client_info": {
+          "package_name": "com.example.stellarc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "416837154018-1volblfqeji967fu9hafu55rs7i0tuge.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.stellarc",
+            "certificate_hash": "4550a84dcf5d45708b1d5ffba335e394378f5a81"
+          }
+        },
+        {
+          "client_id": "416837154018-9bn973pkp6kp3pcqgfmf10vr81iem2ae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSj9owx1yg1fAKtQCEaNu-Ns2optR55UQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "416837154018-9bn973pkp6kp3pcqgfmf10vr81iem2ae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "416837154018-jt979m2g8lss7k6163q3adi0bmrsc4r4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.stellarc"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
